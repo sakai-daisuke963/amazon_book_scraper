@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Excel output / temp files
+output.xlsx
+~$*.xlsx
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
